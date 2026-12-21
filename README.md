@@ -1,5 +1,12 @@
 <div align="center">
 
+![Image alt](https://github.com/wiltedorchidswoah/wiltedorchidswoah/blob/3ba89ea3c9c5c0e74b3318947453b0adb2c8c781/clock-itft.gif)
+
+----
+
+<div align="center">
+  
+Wip
 <!--
 **wiltedorchidswoah/wiltedorchidswoah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
